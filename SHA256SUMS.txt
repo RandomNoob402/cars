@@ -1,0 +1,13 @@
+d46ec07b465b634c96f5777ce1b9932624e76f896b2547df58c1bb49ae9e2be4  addon/BMW M3 CS Touring ADD-ON 0.6 (by hazey).zip
+f7a75ca66e0419a913478e13a997c1ed8377c8f1fdd2df03a8787477410b73d5  addon/BMW M5 Touring ADD-ON 0.6 (by hazey).zip
+9ec42e7f8129fc5b7d201a2794854365569f58240fc5fca14b3aa138170668a2  addon/Mercedes-AMG S65 W222 - STANDALONE MET SOUND 3.1 (by hazey).zip
+471433abbae8a50d3a3ae80d7fffc4cd06253a6d8cceac85e4a040cfa7e05237  replacer/ABT Audi RS7-R (by hazey).zip
+8de25eb28ef364dd23a590cb9b7ad7c3e287af7830e28eb890daf4207a82507a  replacer/Audi RS5 Coupe (by hazey).zip
+93f2c09cda357d000e9193be2d2ee95cff2b7b08f81b9cedca371e1df8acb4f6  replacer/Audi RS6 Avant GT (by hazey).zip
+b51076dca2999d8703f112c5675e91a861d7c8cf06404189a19cd5d86fc360cd  replacer/BMW M3 CS Touring (by hazey).zip
+81f0cd7dd1f18cba11d84a0e863fbf2b7ad8e3d71dc4c375d3ac920d00c897f8  replacer/BMW M5 E39 (by hazey).zip
+944158a18c2c78bf09c4be5c69936800ac8c37405c13c3e5caaa6e84c010bdfd  replacer/Mercedes-AMG GT Black Series (by hazey).zip
+55bd87797f6579e376ff65b36a5c6278a0e884b658c7da2cf38614be139f2f31  replacer/Mercedes-AMG S65 W222 (by hazey).zip
+89937cde621ba1deee2eed4d819d0606f0995836207d131c7f8f512621429fb5  replacer/Mercedes-AMG S65 W222 - MET SOUND (by hazey).zip
+316e25b661d28086af7ccd4dfc2a7ac79e5b7a672408212ae2bc8ed31fabca78  replacer/Porsche 911 GT3 RS (by hazey).zip
+6cee9d62cdddfd088a5c681625582dbbcf078e8440cc790abd47e0fae0a6585a  replacer/Volkswagen Golf R (by hazey).zip
