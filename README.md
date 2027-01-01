@@ -2,9 +2,9 @@
 
 Standalone addons and replacements for PC, game version 1.0.2.1, offline single player.
 
-**[Hazey Car Loader 2.0](https://github.com/RandomNoob402/Hazey-Car-Loader-2.0)** · [Python edition for Windows and Linux (preview)](https://github.com/RandomNoob402/Hazey-Car-Loader-2.0-Python)
+**[Hazey Car Loader 2.1](https://github.com/RandomNoob402/Hazey-Car-Loader-2.0)** · [Python edition for Windows and Linux (preview)](https://github.com/RandomNoob402/Hazey-Car-Loader-2.0-Python)
 
-Download an individual ZIP below. Close the game, back up your save and drop the unopened ZIP into Car Loader 2.0. Skip older installers bundled inside the archives.
+Download an individual ZIP below. Close the game, back up your save and drop the unopened ZIP into Car Loader 2.1. Skip older installers bundled inside the archives.
 
 ## [Standalone addons](addon)
 
@@ -17,7 +17,7 @@ Adds a separate car. Use the model hash to spawn it.
 | BMW M5 Touring (G99) | 0.6 (test version) | Jugular with optional M5 engine and gear sound | `0x237FB1DF01D48B3F` | [ZIP · 8.6 MB](https://github.com/RandomNoob402/cars/raw/main/addon/BMW%20M5%20Touring%20ADD-ON%200.6%20%28by%20hazey%29.zip) |
 | Mercedes-AMG S65 W222 | 1.0 · sound 3.1 (test) | Schafter V12 with optional V12 + DSG sound 3.1 | `0x333933EF5F5740D8` | [ZIP · 9.1 MB](https://github.com/RandomNoob402/cars/raw/main/addon/Mercedes-AMG%20S65%20W222%20-%20STANDALONE%20MET%20SOUND%203.1%20%28by%20hazey%29.zip) |
 
-\* BMW M2: Car Loader 2.0 adds the car with the sound of the Cypher. For its own engine sound, unpack the ZIP and put its `mods` folder in your launcher's folder, replacing the loader files. VISE is not needed. 3D model by [Ddiaz Design](https://sketchfab.com/3d-models/2024-vorsteiner-bmw-g87-m2-vrs-aero-body-kit-0c0fa796ac4842fcbfe87994aba0e2eb), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), changed to fit the game.
+\* BMW M2: its own engine sound needs Car Loader 2.1. Drop the ZIP in the app, VISE is not needed. In 2.0 the car has the sound of the Cypher. 3D model by [Ddiaz Design](https://sketchfab.com/3d-models/2024-vorsteiner-bmw-g87-m2-vrs-aero-body-kit-0c0fa796ac4842fcbfe87994aba0e2eb), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), changed to fit the game.
 
 ## [Replacers](replacer)
 
