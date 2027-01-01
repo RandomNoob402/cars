@@ -12,9 +12,12 @@ Adds a separate car. Use the model hash to spawn it.
 
 | Car | Version | Based on | Model hash | Download |
 |---|---|---|---|---|
+| BMW M2 G87 Vorsteiner | 0.2 (test version) | Cypher with its own engine sound* | `0xED43B143A8CE580F` | [ZIP · 7.0 MB](https://github.com/RandomNoob402/cars/raw/main/addon/BMW%20M2%20G87%20Vorsteiner%20ADD-ON%200.2%20%28by%20hazey%29.zip) |
 | BMW M3 CS Touring | 0.6 (test version) | Jugular | `0x09B2D002D0E18DE2` | [ZIP · 7.8 MB](https://github.com/RandomNoob402/cars/raw/main/addon/BMW%20M3%20CS%20Touring%20ADD-ON%200.6%20%28by%20hazey%29.zip) |
 | BMW M5 Touring (G99) | 0.6 (test version) | Jugular with optional M5 engine and gear sound | `0x237FB1DF01D48B3F` | [ZIP · 8.6 MB](https://github.com/RandomNoob402/cars/raw/main/addon/BMW%20M5%20Touring%20ADD-ON%200.6%20%28by%20hazey%29.zip) |
 | Mercedes-AMG S65 W222 | 1.0 · sound 3.1 (test) | Schafter V12 with optional V12 + DSG sound 3.1 | `0x333933EF5F5740D8` | [ZIP · 9.1 MB](https://github.com/RandomNoob402/cars/raw/main/addon/Mercedes-AMG%20S65%20W222%20-%20STANDALONE%20MET%20SOUND%203.1%20%28by%20hazey%29.zip) |
+
+\* BMW M2: Car Loader 2.0 adds the car with the sound of the Cypher. For its own engine sound, unpack the ZIP and put its `mods` folder in your launcher's folder, replacing the loader files. VISE is not needed. 3D model by [Ddiaz Design](https://sketchfab.com/3d-models/2024-vorsteiner-bmw-g87-m2-vrs-aero-body-kit-0c0fa796ac4842fcbfe87994aba0e2eb), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), changed to fit the game.
 
 ## [Replacers](replacer)
 

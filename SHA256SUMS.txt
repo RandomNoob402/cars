@@ -1,3 +1,4 @@
+b1b9d6ef8ae38b9f37720b1046252a975ec85b2ff3057e6c62704bd48dad90f7  addon/BMW M2 G87 Vorsteiner ADD-ON 0.2 (by hazey).zip
 d46ec07b465b634c96f5777ce1b9932624e76f896b2547df58c1bb49ae9e2be4  addon/BMW M3 CS Touring ADD-ON 0.6 (by hazey).zip
 f7a75ca66e0419a913478e13a997c1ed8377c8f1fdd2df03a8787477410b73d5  addon/BMW M5 Touring ADD-ON 0.6 (by hazey).zip
 9ec42e7f8129fc5b7d201a2794854365569f58240fc5fca14b3aa138170668a2  addon/Mercedes-AMG S65 W222 - STANDALONE MET SOUND 3.1 (by hazey).zip
